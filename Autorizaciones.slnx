@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Autorizaciones.Api/Autorizaciones.Api.csproj" />
+  <Project Path="Autorizaciones.Application/Autorizaciones.Application.csproj" />
+  <Project Path="Autorizaciones.Domain/Autorizaciones.Domain.csproj" />
+  <Project Path="Autorizaciones.Infrastructure/Autorizaciones.Infrastructure.csproj" />
+  <Project Path="Autorizaciones.Tests/Autorizaciones.Tests.csproj" />
+</Solution>
